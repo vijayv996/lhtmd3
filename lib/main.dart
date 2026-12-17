@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:lhtmd3/pages/habits_page.dart';
 import 'package:lhtmd3/pages/heatmap_habits_page.dart';
 import 'package:lhtmd3/pages/pomodoro_page.dart';

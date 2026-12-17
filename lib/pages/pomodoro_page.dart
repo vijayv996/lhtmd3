@@ -1,5 +1,5 @@
 import 'package:analog_timer/analog_timer.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:lhtmd3/models/pomo_entry.dart';
 import 'package:lhtmd3/pages/pomodoro_stats.dart';
 import 'package:lhtmd3/services/database.dart';

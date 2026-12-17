@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:lhtmd3/models/habit_entry.dart';
 import 'package:lhtmd3/util/date_util.dart';
 import 'package:lhtmd3/widgets/heat_map_widget.dart';

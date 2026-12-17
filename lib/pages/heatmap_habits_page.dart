@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:lhtmd3/models/habit_with_entries.dart';
 import 'package:lhtmd3/services/database.dart';
 import 'package:lhtmd3/util/date_util.dart';
